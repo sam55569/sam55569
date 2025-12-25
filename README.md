@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Sam 👋
 
-<!--
-**sam55569/sam55569** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer**  
+Crafting AI models with **Python** & **TensorFlow**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 💻 Software Engineer focused on **Machine Learning & AI**
+- 🐍 Strong with **Python**, exploring data-driven solutions
+- 🤖 Building and experimenting with **TensorFlow models**
+- 📈 Interested in real-world AI applications and optimization
+- 🌱 Always learning, always improving
+
+---
+
+### 🛠 Tech Stack
+- **Languages:** Python  
+- **AI / ML:** TensorFlow, NumPy, Pandas  
+- **Tools:** Git, GitHub, Jupyter Notebook  
+
+---
+
+### 📌 What I'm Working On
+- Training and tuning machine learning models  
+- Improving model performance and efficiency  
+- Expanding into deep learning and applied AI projects  
+
+---
+
+### 📫 Connect
+- Email:  samnalbandi552@gmail.com
+
+> *"Code is not just written — it’s engineered."*
